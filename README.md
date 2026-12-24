@@ -8,7 +8,7 @@ A web-based inventory management application built using Django REST Framework a
 - Python
 - Django
 - Django REST Framework
-- SQLite
+- PostgreSQL
 
 **Frontend**
 - React.js
